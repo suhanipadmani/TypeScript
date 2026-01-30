@@ -1,0 +1,78 @@
+## Type annotation and inference :
+
+- Annotation : explicit typing , tell typescript to exactly what type a variable should be.
+- Type inference : automatically determine the type of a variable based on its initial value.
+                : have a by default type 'any' 
+
+## Special types :
+
+1. any - no type checking , accepts any type (temporary use)
+
+2. unknown - type-safe counterpart of 'any'
+           - check before use
+
+3. never - represents the type of values that never occur, something never happens or should never happens
+         - used whrn that function never finishes
+
+4. undefined - a variable has been declared but not assigned a value
+5. null - means value exists but empty, intentional absence of value
+
+6. void - function that returns nothing
+
+
+## TS tuples
+
+- type array with length and type of each index
+- to define tuple, specify the type of each element in array
+- orders matters in tuple and will throw an error if we put them in wrong order
+
+## TS enums
+
+- special class that represents groups of constants
+- it can be string and numeric
+
+## TS Type Aliases and Interfaces
+
+- Aliases - defining types with custom name , used for strig , objects, arrays
+- Interfaces - use interface for objects only
+
+## Type Casting
+
+- 'as' Keyword - directly change the type of the given variable
+- <> brackets - same work as "as", avoids in React
+
+## Generics - type-safe
+- syntax :  function fn<T>(arg: T): T {
+                return arg;
+            }
+
+## TS Utility Types 
+
+- Partial<T> - Modify types without duplication
+            Makes all properties optional
+            Perfect for update APIs
+
+- Required<T> - changes all the properties in an object to be required
+
+- Record<K,T> - create object type with specified key
+
+- Omit<T,K> - removes keys from an object type
+
+- Pick<T,K> - removes all but the specified keys from an object type.
+
+- Exclude<T,U> - removes types from the union
+
+- ReturnType<T> - get function return type
+
+- Parameters<T> - extracts function parameter
+
+
+## TS keyof - type operator that returns a union of all property names (keys) of a type
+
+
+
+
+
+
+
+
